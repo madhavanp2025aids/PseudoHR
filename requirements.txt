@@ -4,3 +4,4 @@ python-docx==0.8.11
 PyPDF2==3.0.1
 fpdf2==2.6.1
 requests==2.31.0
+gunicorn==22.0.0
